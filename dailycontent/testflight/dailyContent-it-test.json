@@ -5326,24 +5326,24 @@
       "notificationTitle": "Oggi: La Grande Fattoria",
       "notificationText": "Ci sono milioni di maiali nei Paesi Bassi. Dove sono?? 🐷 - Ricetta del giorno: Jambalaya di Verdure",
       "home": {
-        "title": "Hidden pigs",
+        "title": "Maiali nascosti",
         "category": 1
       },
       "pages": [
         {
           "id": 0,
           "type": "text",
-          "title": "I Paesi Bassi usano un sistema a stelle per valutare il benessere degli animali. Un prodotto a base di carne può avere da 0 a 3 stelleThe Netherlands uses a star system to show the wellbeing of animals. A meat product can have 0-3 stars ⭐️"
+          "title": "I Paesi Bassi usano un sistema a stelle per valutare il benessere degli animali. Un prodotto a base di carne può avere da 0 a 3 stelle⭐️"
         },
         {
           "id": 1,
           "type": "text",
-          "title": "Soltanto i maiali contrassegnati con 2 o 3 stelle vivono in una stalla da cui possono uscire all’aperto Only the pigs with 2 or 3 stars live in a stable where they can go outside 🐷"
+          "title": "Soltanto i maiali contrassegnati con 2 o 3 stelle vivono in una stalla da cui possono uscire all’aperto 🐷"
         },
         {
           "id": 2,
           "type": "question",
-          "title": "Quale percentuale dei maiali nei Paesi Bassi non escono mai all’apertoHow many of the pigs in the Netherlands never come outside? ",
+          "title": "Quale percentuale dei maiali nei Paesi Bassi non escono mai all’aperto?",
           "subtitle": "",
           "answerOptions": [
             {
@@ -5363,7 +5363,7 @@
             }
           ],
           "answerExplanation": {
-            "text": "Purtroppo è molto difficile trovare carne di maiale a 2-3 stelle. Il benessere degli animali suini è un problema serio.\n\nVediamo spesso mucche nei campi, mentre i maiali sono nascosti alla vista. Non li vedi mai, anche se nell’UE ci sono molti più maiali che muccheUnfortunately it is very difficult to find 2-3 star pork. The animal welfare of pigs is a serious issue.\n\nWe often see cows in the fields, while pigs are hidden out of sight. You never see them, even though there are way more pigs than cows in the Netherlands and the EU.",
+            "text": "Purtroppo è molto difficile trovare carne di maiale a 2-3 stelle. Il benessere degli animali suini è un problema serio.\n\nVediamo spesso mucche nei campi, mentre i maiali sono nascosti alla vista. Non li vedi mai, anche se nell’UE ci sono molti più maiali che mucche.",
             "imageURL": "https://cdn.shopify.com/s/files/1/0907/3904/8792/files/pigs_space_IT.png?v=1793634054"
           }
         },

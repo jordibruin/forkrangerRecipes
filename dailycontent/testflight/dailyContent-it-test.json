@@ -1899,7 +1899,7 @@
           "supporterOnly": true,
           "hometitle": "Quante persone sono disposte a mangiare poca carne?",
           "type": "text",
-          "title": "In the Netherlands, 9% of people are eating low amounts of meat 👍"
+          "title": "In Italia l’8% delle persone non mangia carne 👍"
         },
         {
           "id": 5,
@@ -1910,12 +1910,12 @@
           "answerOptions": [
             {
               "id": 0,
-              "title": "15%",
+              "title": "23%",
               "correct": false
             },
             {
               "id": 1,
-              "title": "42%",
+              "title": "59%",
               "correct": true
             },
             {
@@ -1925,11 +1925,11 @@
             }
           ],
           "answerExplanation": {
-            "text": "Naturalmente ci sono ancora molte persone che non vogliono mangiare meno carne. Ma quasi la metà della popolazione è aperta a questa possibilità! Ma non lo stanno ancora facendo. Come disse Gandhi: “La differenza tra ciò che facciamo e ciò che siamo capaci di fare basterebbe a risolvere la maggior parte dei problemi del mondo.”\no Probabilmente c’è qualcuno così anche nel tuo ambiente. Quindi forse imparare a conoscere questa app o ricevere un libro di Fork Ranger è tutto ciò di cui hanno bisogno per agire😉",
+            "text": "Naturalmente ci sono ancora molte persone che non vogliono mangiare meno carne. Ma più della metà della popolazione è aperta a questa possibilità! Ma non lo stanno ancora facendo. Come disse Gandhi: “La differenza tra ciò che facciamo e ciò che siamo capaci di fare basterebbe a risolvere la maggior parte dei problemi del mondo.”\no Probabilmente c’è qualcuno così anche nel tuo ambiente. Quindi forse imparare a conoscere questa app o ricevere un libro di Fork Ranger è tutto ciò di cui hanno bisogno per agire😉",
             "imageURL": "",
             "title": "🫶",
-            "sourceURL": "https://www.pbl.nl/publicaties/hoe-circulair-zijn-nederlandse-consumenten",
-            "urlButtonText": "View source"
+            "sourceURL": "https://smartproteinproject.eu/wp-content/uploads/Smart-Protein-European-Consumer-Survey_2023_extended.pdf",
+            "urlButtonText": "Visualizza sorgente"
           }
         }
       ]

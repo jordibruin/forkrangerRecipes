@@ -1109,37 +1109,37 @@
           "id": 4,
           "supporterOnly": true,
           "type": "text",
-          "title": "Throwing away food not only costs land and water, but also money 💸"
+          "title": "Buttare via il cibo non solo comporta uno spreco di terra e acqua, ma anche di denaro 💸"
         },
         {
           "id": 5,
           "supporterOnly": true,
           "type": "question",
-          "title": "The cost of food waste in Dutch households is equal to…",
-          "subtitle": "per person per year",
+          "title": "Il costo dello spreco di cibo In italia è pari a…",
+          "subtitle": "a persona all'anno, per una famiglia di 4 persone",
           "answerOptions": [
             {
               "id": 0,
-              "title": "1 Fork Ranger book (29€)",
+              "title": "1 libro di Fork Ranger (29€)",
               "correct": false
             },
             {
               "id": 1,
-              "title": "ca. 2 Fork Ranger books",
+              "title": "Ca.2 libri di Fork Ranger",
               "correct": false
             },
             {
               "id": 2,
-              "title": "ca. 5 Fork Ranger books",
+              "title": "Ca. 4 libri di Fork Ranger",
               "correct": true
             }
           ],
           "answerExplanation": {
-            "text": "The food that people waste at home in the Netherlands is equal to 138€ per person per year. So for a family of four it’s over 500€!\n\nAnd if it would be the case that these 138€ don’t bother you, maybe you can consider buying Fork Ranger books as a gift for your family and friends 😉",
+            "text": "Il valore del cibo che la gente spreca a casa in Italia varia da 375€ a 404€ per famiglia all’anno.\n\nQuindi, se questo non ti disturba, magari puoi prendere in considerazione l'acquisto di libri di Fork Ranger come regalo per la tua famiglia e i tuoi amici 😉",
             "imageURL": "",
             "title": "💸",
-            "sourceURL": "https://www.voedingscentrum.nl/Assets/Uploads/voedingscentrum/Documents/Professionals/Pers/Pers overig/Rapport Voedselverspilling 2022.pdf",
-            "urlButtonText": "View source"
+            "sourceURL": "https://www.mdpi.com/2071-1050/16/23/10614",
+            "urlButtonText": "Visualizza sorgente"
           }
         }
       ]
